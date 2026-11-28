@@ -1,7 +1,36 @@
+:root {
+  color-scheme: light;
+  --color-background: #e7dac9;
+  --color-surface: #eaddcc;
+  --color-surface-raised: #d8c4ad;
+  --color-text: #33241b;
+  --color-text-muted: #614b3b;
+  --color-coffee: #4a3025;
+  --color-coffee-deep: #2e1d15;
+  --color-accent: #865335;
+  --color-accent-light: #b17a50;
+  --color-border: #d2bea6;
+}
+
+html {
+  background-color: var(--color-background);
+}
+
 .page {
   max-width: 1440px;
   margin: 0 auto;
-  background-color: #1e1e1e;
+  background-color: var(--color-background);
   font-family: "OpenSans", Arial, sans-serif;
-  color: white;
+  color: var(--color-text);
+}
+
+.main {
+  padding: 80px 80px 0;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 1023.98px) {
+  .main {
+    padding: 40px 0 0;
+  }
 }

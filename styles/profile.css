@@ -1,9 +1,22 @@
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 793px) 387px;
+  justify-content: space-between;
+  align-items: start;
+  column-gap: 40px;
+  margin-bottom: 100px;
+}
+
+.profile__content {
+  min-width: 0;
+}
+
 .profile__name {
   font-family: "ArchivoBlack", "Arial Black", Arial, sans-serif;
   font-style: normal;
   font-size: 72px;
   font-weight: 400;
-  color: #ffffff;
+  color: var(--color-text);
   width: 793px;
 }
 .profile__image {
@@ -14,13 +27,13 @@
 .profile__developer {
   font-size: 18px;
   font-weight: 400;
-  color: #ffffff;
+  color: var(--color-text-muted);
   width: 790px;
 }
 .profile__details {
   font-size: 18px;
   font-weight: 400;
-  color: #ffffff;
+  color: var(--color-text);
   width: 793px;
 }
 .profile__links {
@@ -31,10 +44,14 @@
 .profile__link {
   font-size: 18px;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--color-text);
   opacity: 0.55;
   text-decoration: none;
-  background: linear-gradient(to right, purple, darkblue, blue);
+  background: linear-gradient(
+    to right,
+    var(--color-accent),
+    var(--color-accent-light)
+  );
   background-size: 115% 5px;
   background-repeat: no-repeat;
   background-position: bottom;
@@ -46,7 +63,7 @@
 
 .profile__link:hover,
 .profile__link:focus-visible {
-  color: #ffffff;
+  color: var(--color-coffee);
   opacity: 1;
   transform: translateY(-1px);
 }
@@ -84,22 +101,17 @@
 @media screen and (min-width: 768px) and (max-width: 1023.98px) {
   .profile {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 216px;
-    grid-template-areas:
-      "name image"
-      "developer image"
-      "details image"
-      "links image";
+    grid-template-columns: minmax(0, 452px) 216px;
+    justify-content: space-between;
     column-gap: 20px;
     padding: 0 40px;
   }
 
-  .profile__name {
-    grid-area: name;
+  .profile__content {
+    min-width: 0;
   }
 
   .profile__image {
-    grid-area: image;
     display: block;
     align-self: start;
     margin: 0;
@@ -126,13 +138,14 @@
     flex-direction: column;
     align-items: flex-start;
     padding: 0 16px;
+    margin-bottom: 60px;
   }
 
   .profile__name {
     order: 0;
     font-size: 36px;
     font-weight: 400;
-    color: #ffffff;
+    color: var(--color-text);
     width: 280px;
     max-width: 100%;
     margin: 0 0 8px;
