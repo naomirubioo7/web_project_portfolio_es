@@ -33,12 +33,7 @@
 
 @media screen and (max-width: 1023.98px) {
   .skills__list {
-    width: 100%;
     max-width: 43.125rem;
-    box-sizing: border-box;
-    margin: 0 auto;
-    padding: 0;
-    gap: calc((100% - 18.75rem) / 5);
   }
 }
 
@@ -62,7 +57,6 @@
 
   .skills__list {
     display: grid;
-    width: 100%;
     max-width: 17.5rem;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: center;

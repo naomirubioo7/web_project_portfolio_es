@@ -1,3 +1,4 @@
+NOMBRE DEL PROYECTO:
 Portafolio de Naomi Rubio
 
 ## Descripción
@@ -5,7 +6,7 @@ Portafolio de Naomi Rubio
 Portafolio personal responsivo que presenta el perfil profesional de Naomi
 Rubio, sus habilidades, herramientas y proyectos destacados. Permite navegar
 por las secciones, acceder a proyectos publicados y ponerse en contacto por
-correo electrónico.
+correo electrónico. Usando una paleta de colores terreos al estilo sofisticado.
 
 ## Tecnologías y técnicas
 

@@ -34,6 +34,7 @@
   font-size: 18px;
   font-weight: 400;
   color: var(--color-text);
+  font-family: "OpenSans", Arial, sans-serif;
   width: 793px;
 }
 .profile__links {
@@ -42,6 +43,7 @@
 }
 
 .profile__link {
+  font-family: "OpenSans", Arial, sans-serif;
   font-size: 18px;
   font-weight: 600;
   color: var(--color-text);
@@ -98,6 +100,26 @@
   }
 }
 
+@media screen and (min-width: 1024px) and (max-width: 1379.98px) {
+  .profile {
+    grid-template-columns: minmax(0, 2fr) minmax(216px, 1fr);
+    column-gap: clamp(20px, 3vw, 40px);
+  }
+
+  .profile__name,
+  .profile__developer,
+  .profile__details {
+    width: 100%;
+  }
+
+  .profile__image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 387 / 500;
+    object-fit: cover;
+  }
+}
+
 @media screen and (min-width: 768px) and (max-width: 1023.98px) {
   .profile {
     display: grid;
@@ -107,10 +129,6 @@
     padding: 0 40px;
   }
 
-  .profile__content {
-    min-width: 0;
-  }
-
   .profile__image {
     display: block;
     align-self: start;
@@ -118,17 +136,8 @@
     object-fit: cover;
   }
 
-  .profile__developer {
-    grid-area: developer;
-  }
-
   .profile__details {
-    grid-area: details;
     width: 100%;
-  }
-
-  .profile__links {
-    grid-area: links;
   }
 }
 
